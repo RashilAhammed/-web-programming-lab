@@ -45,7 +45,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }
 </style>
 </head>
-<body>
+<body><center>
 
 <h2>Registration Form</h2>
 
@@ -85,6 +85,6 @@ if ($success) {
     echo "<p style='color:green'>$success</p>";
 }
 ?>
-
+</center>
 </body>
 </html>
